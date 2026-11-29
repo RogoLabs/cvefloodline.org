@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T19:14:16Z",
+  "generated": "2026-11-29T19:39:08Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,183 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-11-27",
-  "latest_epss_date": "2026-11-28",
+  "latest_epss_date": "2026-11-29",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 47321,
-    "backfilled": 620,
-    "net_total": 46701,
-    "kev": 86,
-    "cross10_pit": 11,
+    "total": 47386,
+    "backfilled": 619,
+    "net_total": 46767,
+    "kev": 85,
+    "cross10_pit": 12,
     "mature_horizon": 30,
-    "cross10_matured": 30,
+    "cross10_matured": 29,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 32053
+    "matured_eligible_total": 32222
   },
   "days": [
-    {
-      "date": "2026-08-28",
-      "epss_model_version": "v2026.06.15",
-      "total": 496,
-      "backfilled": 3,
-      "net_total": 493,
-      "kev": 3,
-      "kev_lag_median": 3,
-      "epss_p90": 0.00428,
-      "epss_max": 0.02417,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00428,
-          "max": 0.02417,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00447,
-          "max": 0.07666,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00645,
-          "max": 0.14121,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00705,
-          "max": 0.14372,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-82329",
-          "vendor": "jfrog",
-          "product": "artifactory",
-          "title": "Potential authentication bypass leading to administrative access in Artifactory",
-          "epss0": 0.00377,
-          "epss_peak": 0.14372,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-81578",
-          "vendor": "PaperCut",
-          "product": "PaperCut MF/NG",
-          "title": "PaperCut MF/NG: Authentication Bypass",
-          "epss0": 0.00393,
-          "epss_peak": 0.04481,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-82078",
-          "vendor": "PaperCut",
-          "product": "PaperCut MF/NG",
-          "title": "PaperCut MF/NG: Unsafe Dynamic Class Loading in Database Connector",
-          "epss0": 0.00462,
-          "epss_peak": 0.03843,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-08-29",
       "epss_model_version": "v2026.06.15",
@@ -564,7 +401,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00701,
+          "max": 0.03605,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": []
     },
@@ -3388,19 +3249,19 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-96655",
+          "id": "CVE-2026-96652",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server arbitrary-host SSRF",
+          "title": "Plex Media Server SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
         },
         {
-          "id": "CVE-2026-96652",
+          "id": "CVE-2026-96655",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server SSRF",
+          "title": "Plex Media Server arbitrary-host SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
@@ -7843,7 +7704,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.0064,
+          "max": 0.02803,
+          "coverage": 0.9985,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": []
@@ -10139,7 +10024,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00559,
+          "max": 0.02126,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10150,7 +10059,7 @@
           "product": "MailAssure",
           "title": "MailAssure / SpamExperts: Server-Side Request Forgery in relay LDAP synchronisation connection check",
           "epss0": 0.00354,
-          "epss_peak": 0.00354,
+          "epss_peak": 0.0186,
           "kev": true
         }
       ]
@@ -10353,6 +10262,88 @@
         "90": null
       },
       "named": []
+    },
+    {
+      "date": "2026-11-26",
+      "epss_model_version": "v2026.06.15",
+      "total": 561,
+      "backfilled": 2,
+      "net_total": 559,
+      "kev": 2,
+      "kev_lag_median": 1,
+      "epss_p90": 0.00687,
+      "epss_max": 0.11053,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 1,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00687,
+          "max": 0.11053,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-132165",
+          "vendor": "Drupal",
+          "product": "Drupal core",
+          "title": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017",
+          "epss0": 0.11053,
+          "epss_peak": 0.11053,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-136716",
+          "vendor": "Drupal",
+          "product": "Drupal core",
+          "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
+          "epss0": 0.01014,
+          "epss_peak": 0.01014,
+          "kev": true
+        }
+      ]
     }
   ]
 }
