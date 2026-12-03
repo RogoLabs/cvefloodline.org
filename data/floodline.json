@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T09:38:33Z",
+  "generated": "2026-12-03T14:00:31Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,174 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-11-30",
-  "latest_epss_date": "2026-12-01",
+  "latest_epss_date": "2026-12-03",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 47410,
-    "backfilled": 619,
-    "net_total": 46791,
+    "total": 48562,
+    "backfilled": 618,
+    "net_total": 47944,
     "kev": 86,
-    "cross10_pit": 12,
+    "cross10_pit": 14,
     "mature_horizon": 30,
-    "cross10_matured": 29,
-    "matured_eligible_days": 62,
-    "matured_eligible_total": 31920
+    "cross10_matured": 31,
+    "matured_eligible_days": 63,
+    "matured_eligible_total": 32698
   },
   "days": [
-    {
-      "date": "2026-09-01",
-      "epss_model_version": "v2026.06.15",
-      "total": 477,
-      "backfilled": 8,
-      "net_total": 469,
-      "kev": 2,
-      "kev_lag_median": 1,
-      "epss_p90": 0.00437,
-      "epss_max": 0.02339,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00437,
-          "max": 0.02339,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00462,
-          "max": 0.02339,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00693,
-          "max": 0.1076,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00739,
-          "max": 0.09889,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-83549",
-          "vendor": "SonicWall",
-          "product": "SMA1000",
-          "title": "",
-          "epss0": 0.00917,
-          "epss_peak": 0.1076,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-83548",
-          "vendor": "SonicWall",
-          "product": "SMA1000",
-          "title": "",
-          "epss0": 0.00266,
-          "epss_peak": 0.08757,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-09-02",
       "epss_model_version": "v2026.06.15",
@@ -430,7 +276,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00552,
+          "max": 0.60004,
+          "coverage": 0.9971,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -439,7 +309,7 @@
           "product": "Chrome",
           "title": "",
           "epss0": 0.00462,
-          "epss_peak": 0.48881,
+          "epss_peak": 0.60004,
           "kev": true
         }
       ]
@@ -551,7 +421,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00479,
+          "max": 0.02089,
+          "coverage": 0.9964,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": []
     },
@@ -2892,19 +2786,19 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-96655",
+          "id": "CVE-2026-96652",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server arbitrary-host SSRF",
+          "title": "Plex Media Server SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
         },
         {
-          "id": "CVE-2026-96652",
+          "id": "CVE-2026-96655",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server SSRF",
+          "title": "Plex Media Server arbitrary-host SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
@@ -7690,7 +7584,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00554,
+          "max": 0.77091,
+          "coverage": 0.9979,
+          "thresholds": {
+            "10": 2,
+            "15": 2,
+            "20": 2,
+            "25": 2,
+            "30": 2,
+            "35": 2,
+            "40": 2,
+            "45": 2,
+            "50": 2,
+            "55": 2,
+            "60": 2,
+            "65": 2,
+            "70": 1,
+            "75": 1,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -7700,7 +7618,7 @@
           "product": "Barracuda Email Security Gateway (ESG)",
           "title": "Authentication Bypass Allows Global Configuration Restore in Barracuda Email Security Gateway",
           "epss0": 0.00728,
-          "epss_peak": 0.01602,
+          "epss_peak": 0.77091,
           "kev": true
         },
         {
@@ -7709,8 +7627,17 @@
           "product": "Barracuda Email Security Gateway (ESG)",
           "title": "OS Command Injection in Barracuda Appliances",
           "epss0": 0.00471,
-          "epss_peak": 0.0106,
+          "epss_peak": 0.66465,
           "kev": true
+        },
+        {
+          "id": "CVE-2026-58868",
+          "vendor": "Google",
+          "product": "Android",
+          "title": "",
+          "epss0": 0.00211,
+          "epss_peak": 0.07508,
+          "kev": false
         }
       ]
     },
@@ -7796,26 +7723,50 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00577,
+          "max": 0.12579,
+          "coverage": 0.9859,
+          "thresholds": {
+            "10": 1,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
-        {
-          "id": "CVE-2026-118527",
-          "vendor": "Ivanti",
-          "product": "Connect Secure",
-          "title": "",
-          "epss0": 0.00822,
-          "epss_peak": 0.00822,
-          "kev": true
-        },
         {
           "id": "CVE-2026-115731",
           "vendor": "Perforce",
           "product": "Puppet Enterprise",
           "title": "Report Deserialization Code Execution",
           "epss0": 0.00366,
-          "epss_peak": 0.00366,
+          "epss_peak": 0.12579,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-118527",
+          "vendor": "Ivanti",
+          "product": "Connect Secure",
+          "title": "",
+          "epss0": 0.00822,
+          "epss_peak": 0.07772,
           "kev": true
         }
       ]
@@ -10005,11 +9956,45 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00862,
+          "max": 0.07323,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
-      "named": []
+      "named": [
+        {
+          "id": "CVE-2026-125812",
+          "vendor": "WP Media",
+          "product": "WP Rocket",
+          "title": "WordPress WP Rocket plugin < 3.24.2 - Remote Code Execution (RCE) vulnerability",
+          "epss0": 0.01012,
+          "epss_peak": 0.07323,
+          "kev": false
+        }
+      ]
     },
     {
       "date": "2026-11-26",
@@ -10068,7 +10053,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00807,
+          "max": 0.20709,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 1,
+            "20": 1,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10079,7 +10088,7 @@
           "product": "Drupal core",
           "title": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017",
           "epss0": 0.11053,
-          "epss_peak": 0.11053,
+          "epss_peak": 0.14544,
           "kev": true
         },
         {
@@ -10088,8 +10097,17 @@
           "product": "Drupal core",
           "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
           "epss0": 0.01014,
-          "epss_peak": 0.01014,
+          "epss_peak": 0.05559,
           "kev": true
+        },
+        {
+          "id": "CVE-2026-123903",
+          "vendor": "VMware",
+          "product": "VMware vCenter Server",
+          "title": "vCenter authentication-bypass vulnerability",
+          "epss0": 0.00614,
+          "epss_peak": 0.20709,
+          "kev": false
         }
       ]
     },
@@ -10281,6 +10299,88 @@
         "90": null
       },
       "named": []
+    },
+    {
+      "date": "2026-11-30",
+      "epss_model_version": "v2026.06.15",
+      "total": 1629,
+      "backfilled": 7,
+      "net_total": 1622,
+      "kev": 2,
+      "kev_lag_median": -3,
+      "epss_p90": 0.00538,
+      "epss_max": 0.71195,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 2,
+        "15": 2,
+        "20": 2,
+        "25": 1,
+        "30": 1,
+        "35": 1,
+        "40": 1,
+        "45": 1,
+        "50": 1,
+        "55": 1,
+        "60": 1,
+        "65": 1,
+        "70": 1,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00538,
+          "max": 0.71195,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 2,
+            "20": 2,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-129243",
+          "vendor": "geoserver",
+          "product": "geoserver",
+          "title": "GeoServer: Service security rules bypassed with a prefixed service name such as x/WFS",
+          "epss0": 0.71195,
+          "epss_peak": 0.71195,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-120705",
+          "vendor": "geoserver",
+          "product": "geoserver",
+          "title": "GeoServer: Unauthenticated WFS GetFeatureById XML injection",
+          "epss0": 0.2124,
+          "epss_peak": 0.2124,
+          "kev": true
+        }
+      ]
     }
   ]
 }
