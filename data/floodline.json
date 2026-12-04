@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T14:00:31Z",
+  "generated": "2026-12-04T19:59:47Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,166 +9,21 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-11-30",
-  "latest_epss_date": "2026-12-03",
+  "kev_snapshot_date": "2026-12-04",
+  "latest_epss_date": "2026-12-04",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 48562,
-    "backfilled": 618,
-    "net_total": 47944,
+    "total": 48862,
+    "backfilled": 605,
+    "net_total": 48257,
     "kev": 86,
     "cross10_pit": 14,
     "mature_horizon": 30,
-    "cross10_matured": 31,
+    "cross10_matured": 33,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 32698
+    "matured_eligible_total": 32744
   },
   "days": [
-    {
-      "date": "2026-09-02",
-      "epss_model_version": "v2026.06.15",
-      "total": 321,
-      "backfilled": 17,
-      "net_total": 304,
-      "kev": 0,
-      "kev_lag_median": null,
-      "epss_p90": 0.00398,
-      "epss_max": 0.05148,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00398,
-          "max": 0.05148,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00405,
-          "max": 0.05148,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00629,
-          "max": 0.07523,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00453,
-          "max": 0.06131,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-79756",
-          "vendor": "nuclio",
-          "product": "nuclio",
-          "title": "Nuclio: Unauthenticated OS command injection via namespace header in list-all resource path on local platform",
-          "epss0": 0.05148,
-          "epss_peak": 0.07523,
-          "kev": false
-        }
-      ]
-    },
     {
       "date": "2026-09-03",
       "epss_model_version": "v2026.06.15",
@@ -556,7 +411,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00689,
+          "max": 0.88696,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 1,
+            "80": 1,
+            "85": 1,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -565,16 +444,7 @@
           "product": "RouterOS",
           "title": "SSH session privilege manipulation via a crafted username in Mikrotik RouterOS",
           "epss0": 0.00401,
-          "epss_peak": 0.06392,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-67277",
-          "vendor": "Mikrotik",
-          "product": "RouterOS",
-          "title": "Kernel memory disclosure and denial of service in MikroTik RouterOS btest service",
-          "epss0": 0.00435,
-          "epss_peak": 0.0156,
+          "epss_peak": 0.88696,
           "kev": true
         },
         {
@@ -583,7 +453,16 @@
           "product": "RouterOS",
           "title": "SSH Pre-Authentication Rekey State Bypass in MikroTik RouterOS",
           "epss0": 0.00446,
-          "epss_peak": 0.01027,
+          "epss_peak": 0.13542,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-67277",
+          "vendor": "Mikrotik",
+          "product": "RouterOS",
+          "title": "Kernel memory disclosure and denial of service in MikroTik RouterOS btest service",
+          "epss0": 0.00435,
+          "epss_peak": 0.02455,
           "kev": true
         },
         {
@@ -592,7 +471,7 @@
           "product": "RouterOS",
           "title": "SSH user impersonation possible in Mikrotik RouterOS",
           "epss0": 0.00249,
-          "epss_peak": 0.06451,
+          "epss_peak": 0.08943,
           "kev": false
         }
       ]
@@ -6187,20 +6066,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109618",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via OOM corruption",
-          "epss0": 0.05307,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109619",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via stale global state",
           "epss0": 0.05757,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109618",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via OOM corruption",
+          "epss0": 0.05307,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7853,7 +7732,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00592,
+          "max": 0.2014,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 1,
+            "20": 1,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -7863,7 +7766,7 @@
           "product": "gpustack",
           "title": "GPUStack: Authentication bypass via trusted loopback source (reverse-proxy TCP peer or X-GPUStack-Real-IP header) grants unauthenticated admin",
           "epss0": 0.00331,
-          "epss_peak": 0.00517,
+          "epss_peak": 0.2014,
           "kev": true
         },
         {
@@ -10168,7 +10071,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00748,
+          "max": 0.03226,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10381,6 +10308,69 @@
           "kev": true
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "epss_model_version": "v2026.06.15",
+      "total": 621,
+      "backfilled": 4,
+      "net_total": 617,
+      "kev": 0,
+      "kev_lag_median": null,
+      "epss_p90": 0.00743,
+      "epss_max": 0.02617,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00743,
+          "max": 0.02617,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": []
     }
   ]
 }
