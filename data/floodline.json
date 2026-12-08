@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T00:54:58Z",
+  "generated": "2026-12-08T22:43:12Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,8 +9,8 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-12-07",
-  "latest_epss_date": "2026-12-07",
+  "kev_snapshot_date": "2026-12-08",
+  "latest_epss_date": "2026-12-08",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
     "total": 50939,
@@ -19,9 +19,9 @@
     "kev": 85,
     "cross10_pit": 15,
     "mature_horizon": 30,
-    "cross10_matured": 34,
-    "matured_eligible_days": 62,
-    "matured_eligible_total": 32981
+    "cross10_matured": 35,
+    "matured_eligible_days": 63,
+    "matured_eligible_total": 33304
   },
   "days": [
     {
@@ -439,7 +439,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00455,
+          "max": 0.43286,
+          "coverage": 0.9966,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -448,7 +472,7 @@
           "product": "Quantum Security Gateway",
           "title": "Improper Certificate Validation in Quantum Security Gateway",
           "epss0": 0.00329,
-          "epss_peak": 0.07546,
+          "epss_peak": 0.43286,
           "kev": true
         },
         {
@@ -457,7 +481,7 @@
           "product": "Chrome",
           "title": "",
           "epss0": 0.00291,
-          "epss_peak": 0.03142,
+          "epss_peak": 0.03849,
           "kev": true
         }
       ]
@@ -2140,19 +2164,19 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-96655",
+          "id": "CVE-2026-96652",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server arbitrary-host SSRF",
+          "title": "Plex Media Server SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
         },
         {
-          "id": "CVE-2026-96652",
+          "id": "CVE-2026-96655",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server SSRF",
+          "title": "Plex Media Server arbitrary-host SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
@@ -5541,20 +5565,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109619",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via stale global state",
-          "epss0": 0.05757,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109618",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via OOM corruption",
           "epss0": 0.05307,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109619",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via stale global state",
+          "epss0": 0.05757,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7727,7 +7751,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00501,
+          "max": 0.10202,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -7737,7 +7785,7 @@
           "product": "UnrealIRCd",
           "title": "",
           "epss0": 0.00293,
-          "epss_peak": 0.00508,
+          "epss_peak": 0.10202,
           "kev": true
         }
       ]
@@ -9985,11 +10033,45 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00821,
+          "max": 0.05295,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
-      "named": []
+      "named": [
+        {
+          "id": "CVE-2026-125615",
+          "vendor": "Six Apart Ltd.",
+          "product": "Movable Type",
+          "title": "",
+          "epss0": 0.0213,
+          "epss_peak": 0.05295,
+          "kev": false
+        }
+      ]
     },
     {
       "date": "2026-12-02",
