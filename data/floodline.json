@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T22:43:12Z",
+  "generated": "2026-12-10T01:53:04Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,329 +9,21 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-12-08",
-  "latest_epss_date": "2026-12-08",
+  "kev_snapshot_date": "2026-12-09",
+  "latest_epss_date": "2026-12-09",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 50939,
-    "backfilled": 588,
-    "net_total": 50351,
-    "kev": 85,
+    "total": 50121,
+    "backfilled": 568,
+    "net_total": 49553,
+    "kev": 83,
     "cross10_pit": 15,
     "mature_horizon": 30,
     "cross10_matured": 35,
-    "matured_eligible_days": 63,
-    "matured_eligible_total": 33304
+    "matured_eligible_days": 62,
+    "matured_eligible_total": 32011
   },
   "days": [
-    {
-      "date": "2026-09-07",
-      "epss_model_version": "v2026.06.15",
-      "total": 249,
-      "backfilled": 12,
-      "net_total": 237,
-      "kev": 1,
-      "kev_lag_median": 1,
-      "epss_p90": 0.00512,
-      "epss_max": 0.03353,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00512,
-          "max": 0.03353,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00534,
-          "max": 0.03353,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00758,
-          "max": 0.04928,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00564,
-          "max": 0.99589,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 1,
-            "20": 1,
-            "25": 1,
-            "30": 1,
-            "35": 1,
-            "40": 1,
-            "45": 1,
-            "50": 1,
-            "55": 1,
-            "60": 1,
-            "65": 1,
-            "70": 1,
-            "75": 1,
-            "80": 1,
-            "85": 1,
-            "90": 1,
-            "95": 1
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-75650",
-          "vendor": "Adobe",
-          "product": "Adobe Commerce",
-          "title": "Adobe Commerce | Improper Neutralization of Special Elements Used in a Template Engine (CWE-1336)",
-          "epss0": 0.00676,
-          "epss_peak": 0.99589,
-          "kev": true
-        }
-      ]
-    },
-    {
-      "date": "2026-09-08",
-      "epss_model_version": "v2026.06.15",
-      "total": 1563,
-      "backfilled": 11,
-      "net_total": 1552,
-      "kev": 3,
-      "kev_lag_median": 0,
-      "epss_p90": 0.00834,
-      "epss_max": 0.02167,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00834,
-          "max": 0.02167,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00834,
-          "max": 0.02167,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00922,
-          "max": 0.03616,
-          "coverage": 0.9994,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.01017,
-          "max": 0.09709,
-          "coverage": 0.9994,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-81963",
-          "vendor": "Microsoft",
-          "product": "Windows 11 version 23H2",
-          "title": "Windows Update Stack Elevation of Privilege Vulnerability",
-          "epss0": 0.00631,
-          "epss_peak": 0.09709,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-85880",
-          "vendor": "Microsoft",
-          "product": "Windows 10 Version 1607",
-          "title": "Windows Advanced Local Procedure Call (ALPC) Elevation of Privilege Vulnerability",
-          "epss0": 0.00572,
-          "epss_peak": 0.05364,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-84869",
-          "vendor": "ConnectWise",
-          "product": "ScreenConnect",
-          "title": "ScreenConnect Client: Guest-to-Host File Execution via File-Transfer Actions",
-          "epss0": 0.00382,
-          "epss_peak": 0.01317,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-09-09",
       "epss_model_version": "v2026.06.15",
@@ -593,9 +285,43 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00579,
+          "max": 0.05574,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
-      "named": []
+      "named": [
+        {
+          "id": "CVE-2025-57231",
+          "vendor": "",
+          "product": "n/a",
+          "title": "",
+          "epss0": 0.00155,
+          "epss_peak": 0.05574,
+          "kev": false
+        }
+      ]
     },
     {
       "date": "2026-09-11",
@@ -5565,20 +5291,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109618",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via OOM corruption",
-          "epss0": 0.05307,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109619",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via stale global state",
           "epss0": 0.05757,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109618",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via OOM corruption",
+          "epss0": 0.05307,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7872,7 +7598,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00651,
+          "max": 0.03564,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": []
@@ -8929,8 +8679,8 @@
       "total": 767,
       "backfilled": 2,
       "net_total": 765,
-      "kev": 1,
-      "kev_lag_median": 3,
+      "kev": 2,
+      "kev_lag_median": 19,
       "epss_p90": 0.00707,
       "epss_max": 0.04181,
       "coverage": 1.0,
@@ -9016,6 +8766,15 @@
           "title": "",
           "epss0": 0.03131,
           "epss_peak": 0.27157,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-23871",
+          "vendor": "Facebook",
+          "product": "WhatsApp Business for Android",
+          "title": "",
+          "epss0": 0.0048,
+          "epss_peak": 0.0048,
           "kev": true
         },
         {
@@ -10130,7 +9889,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00875,
+          "max": 0.32436,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 2,
+            "20": 2,
+            "25": 1,
+            "30": 1,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10141,7 +9924,7 @@
           "product": "PingIDM",
           "title": "Incorrect Permission Assignment for Policy Objects",
           "epss0": 0.00697,
-          "epss_peak": 0.00697,
+          "epss_peak": 0.32436,
           "kev": true
         },
         {
@@ -10150,7 +9933,7 @@
           "product": "PingIDM",
           "title": "Improper Preservation of Permissions for Managed Object Fields",
           "epss0": 0.00605,
-          "epss_peak": 0.00605,
+          "epss_peak": 0.02527,
           "kev": true
         },
         {
@@ -10390,6 +10173,142 @@
         "90": null
       },
       "named": []
+    },
+    {
+      "date": "2026-12-06",
+      "epss_model_version": "v2026.06.15",
+      "total": 168,
+      "backfilled": 1,
+      "net_total": 167,
+      "kev": 0,
+      "kev_lag_median": null,
+      "epss_p90": 0.00665,
+      "epss_max": 0.02101,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00665,
+          "max": 0.02101,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": []
+    },
+    {
+      "date": "2026-12-07",
+      "epss_model_version": "v2026.06.15",
+      "total": 826,
+      "backfilled": 2,
+      "net_total": 824,
+      "kev": 1,
+      "kev_lag_median": 0,
+      "epss_p90": 0.00729,
+      "epss_max": 0.03058,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00729,
+          "max": 0.03058,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-145693",
+          "vendor": "Microsoft",
+          "product": "Microsoft Exchange Server Subscription Edition RTM",
+          "title": "Microsoft Exchange Server Spoofing Vulnerability",
+          "epss0": 0.03058,
+          "epss_peak": 0.03058,
+          "kev": true
+        }
+      ]
     }
   ]
 }
