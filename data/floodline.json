@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T01:53:04Z",
+  "generated": "2026-12-11T04:55:02Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,175 +9,21 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-12-09",
-  "latest_epss_date": "2026-12-09",
+  "kev_snapshot_date": "2026-12-10",
+  "latest_epss_date": "2026-12-10",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 50121,
-    "backfilled": 568,
-    "net_total": 49553,
+    "total": 52280,
+    "backfilled": 556,
+    "net_total": 51724,
     "kev": 83,
-    "cross10_pit": 15,
+    "cross10_pit": 17,
     "mature_horizon": 30,
-    "cross10_matured": 35,
+    "cross10_matured": 36,
     "matured_eligible_days": 62,
-    "matured_eligible_total": 32011
+    "matured_eligible_total": 33482
   },
   "days": [
-    {
-      "date": "2026-09-09",
-      "epss_model_version": "v2026.06.15",
-      "total": 593,
-      "backfilled": 17,
-      "net_total": 576,
-      "kev": 2,
-      "kev_lag_median": 13,
-      "epss_p90": 0.00371,
-      "epss_max": 0.0191,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00371,
-          "max": 0.0191,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00431,
-          "max": 0.0191,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00578,
-          "max": 0.07546,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00455,
-          "max": 0.43286,
-          "coverage": 0.9966,
-          "thresholds": {
-            "10": 1,
-            "15": 1,
-            "20": 1,
-            "25": 1,
-            "30": 1,
-            "35": 1,
-            "40": 1,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-85102",
-          "vendor": "checkpoint",
-          "product": "Quantum Security Gateway",
-          "title": "Improper Certificate Validation in Quantum Security Gateway",
-          "epss0": 0.00329,
-          "epss_peak": 0.43286,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-87491",
-          "vendor": "Google",
-          "product": "Chrome",
-          "title": "",
-          "epss0": 0.00291,
-          "epss_peak": 0.03849,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-09-10",
       "epss_model_version": "v2026.06.15",
@@ -430,7 +276,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00596,
+          "max": 0.02853,
+          "coverage": 0.9957,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": []
     },
@@ -1890,19 +1760,19 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-96652",
+          "id": "CVE-2026-96655",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server SSRF",
+          "title": "Plex Media Server arbitrary-host SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
         },
         {
-          "id": "CVE-2026-96655",
+          "id": "CVE-2026-96652",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server arbitrary-host SSRF",
+          "title": "Plex Media Server SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
@@ -7709,7 +7579,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00944,
+          "max": 0.24894,
+          "coverage": 0.9985,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -7719,7 +7613,7 @@
           "product": "Microsoft 365 Apps for Enterprise",
           "title": "Microsoft Outlook Spoofing Vulnerability",
           "epss0": 0.0162,
-          "epss_peak": 0.0162,
+          "epss_peak": 0.24894,
           "kev": true
         },
         {
@@ -7728,8 +7622,17 @@
           "product": "Chrome",
           "title": "",
           "epss0": 0.00962,
-          "epss_peak": 0.00962,
+          "epss_peak": 0.068,
           "kev": true
+        },
+        {
+          "id": "CVE-2026-116928",
+          "vendor": "Microsoft",
+          "product": "Windows 10 Version 1607",
+          "title": "Windows Search Remote Code Execution Vulnerability",
+          "epss0": 0.01161,
+          "epss_peak": 0.08959,
+          "kev": false
         }
       ]
     },
@@ -9838,7 +9741,7 @@
       "total": 758,
       "backfilled": 1,
       "net_total": 757,
-      "kev": 2,
+      "kev": 3,
       "kev_lag_median": 2,
       "epss_p90": 0.00842,
       "epss_max": 0.23529,
@@ -9937,6 +9840,15 @@
           "kev": true
         },
         {
+          "id": "CVE-2026-136858",
+          "vendor": "JetBrains",
+          "product": "TeamCity",
+          "title": "",
+          "epss0": 0.0154,
+          "epss_peak": 0.01662,
+          "kev": true
+        },
+        {
           "id": "CVE-2026-125682",
           "vendor": "Zohocorp",
           "product": "ADManager Plus",
@@ -10004,27 +9916,51 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00855,
+          "max": 0.09728,
+          "coverage": 0.9992,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
       "named": [
-        {
-          "id": "CVE-2026-87887",
-          "vendor": "Acronis",
-          "product": "Acronis Backup plugin for cPanel & WHM",
-          "title": "",
-          "epss0": 0.01841,
-          "epss_peak": 0.01841,
-          "kev": true
-        },
         {
           "id": "CVE-2026-139934",
           "vendor": "Microsoft",
           "product": "Azure API Management (APIM)",
           "title": "Azure API Management Elevation of Privilege Vulnerability",
           "epss0": 0.01499,
-          "epss_peak": 0.01499,
+          "epss_peak": 0.09728,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-87887",
+          "vendor": "Acronis",
+          "product": "Acronis Backup plugin for cPanel & WHM",
+          "title": "",
+          "epss0": 0.01841,
+          "epss_peak": 0.04833,
           "kev": true
         }
       ]
@@ -10307,6 +10243,115 @@
           "epss0": 0.03058,
           "epss_peak": 0.03058,
           "kev": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "epss_model_version": "v2026.06.15",
+      "total": 2752,
+      "backfilled": 5,
+      "net_total": 2747,
+      "kev": 1,
+      "kev_lag_median": 1,
+      "epss_p90": 0.00972,
+      "epss_max": 0.21634,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 2,
+        "15": 1,
+        "20": 1,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00972,
+          "max": 0.21634,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 1,
+            "20": 1,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-142748",
+          "vendor": "Microsoft",
+          "product": "Microsoft .NET Framework 3.5",
+          "title": ".NET Framework Remote Code Execution Vulnerability",
+          "epss0": 0.09176,
+          "epss_peak": 0.09176,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-129245",
+          "vendor": "geoserver",
+          "product": "geoserver",
+          "title": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
+          "epss0": 0.21634,
+          "epss_peak": 0.21634,
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-130196",
+          "vendor": "Microsoft",
+          "product": "Microsoft SharePoint Server Subscription Edition",
+          "title": "Microsoft Office SharePoint Remote Code Execution Vulnerability",
+          "epss0": 0.10783,
+          "epss_peak": 0.10783,
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-129244",
+          "vendor": "geoserver",
+          "product": "geoserver",
+          "title": "GeoServer: WFS stored query exception discloses data directory path",
+          "epss0": 0.05621,
+          "epss_peak": 0.05621,
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-135353",
+          "vendor": "Microsoft",
+          "product": "Windows 10 Version 1607",
+          "title": "Windows OLE Remote Code Execution Vulnerability",
+          "epss0": 0.05589,
+          "epss_peak": 0.05589,
+          "kev": false
         }
       ]
     }
