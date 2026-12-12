@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T04:55:02Z",
+  "generated": "2026-12-12T04:41:01Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,166 +9,21 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-12-10",
-  "latest_epss_date": "2026-12-10",
+  "kev_snapshot_date": "2026-12-11",
+  "latest_epss_date": "2026-12-11",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 52280,
-    "backfilled": 556,
-    "net_total": 51724,
-    "kev": 83,
+    "total": 52976,
+    "backfilled": 563,
+    "net_total": 52413,
+    "kev": 89,
     "cross10_pit": 17,
     "mature_horizon": 30,
-    "cross10_matured": 36,
+    "cross10_matured": 38,
     "matured_eligible_days": 62,
-    "matured_eligible_total": 33482
+    "matured_eligible_total": 33762
   },
   "days": [
-    {
-      "date": "2026-09-10",
-      "epss_model_version": "v2026.06.15",
-      "total": 384,
-      "backfilled": 2,
-      "net_total": 382,
-      "kev": 0,
-      "kev_lag_median": null,
-      "epss_p90": 0.00516,
-      "epss_max": 0.03841,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00516,
-          "max": 0.03841,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00539,
-          "max": 0.03593,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00801,
-          "max": 0.04974,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00579,
-          "max": 0.05574,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2025-57231",
-          "vendor": "",
-          "product": "n/a",
-          "title": "",
-          "epss0": 0.00155,
-          "epss_peak": 0.05574,
-          "kev": false
-        }
-      ]
-    },
     {
       "date": "2026-09-11",
       "epss_model_version": "v2026.06.15",
@@ -411,7 +266,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00461,
+          "max": 0.95495,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 1,
+            "80": 1,
+            "85": 1,
+            "90": 1,
+            "95": 1
+          }
+        }
       },
       "named": [
         {
@@ -420,8 +299,26 @@
           "product": "GitLab",
           "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in GitLab",
           "epss0": 0.01148,
-          "epss_peak": 0.92956,
+          "epss_peak": 0.95495,
           "kev": true
+        },
+        {
+          "id": "CVE-2026-78006",
+          "vendor": "stellarwp",
+          "product": "The Events Calendar",
+          "title": "The Events Calendar <= 6.17.4 - Unauthenticated PHP Object Injection to Remote Code Execution",
+          "epss0": 0.00778,
+          "epss_peak": 0.07338,
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-78159",
+          "vendor": "stellarwp",
+          "product": "The Events Calendar",
+          "title": "The Events Calendar <= 6.17.3 - Unauthenticated Code Injection to Remote Code Execution via Widget 'classes' Map Callable Invocation",
+          "epss0": 0.00762,
+          "epss_peak": 0.05563,
+          "kev": false
         }
       ]
     },
@@ -7718,10 +7615,53 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00687,
+          "max": 0.24851,
+          "coverage": 0.9985,
+          "thresholds": {
+            "10": 2,
+            "15": 2,
+            "20": 1,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
-      "named": []
+      "named": [
+        {
+          "id": "CVE-2026-119618",
+          "vendor": "Apache Software Foundation",
+          "product": "Apache HTTP Server",
+          "title": "Apache HTTP Server: mod_http2: heap corruption and RCE in assign_headers",
+          "epss0": 0.00398,
+          "epss_peak": 0.24851,
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-106023",
+          "vendor": "Apache Software Foundation",
+          "product": "Apache HTTP Server",
+          "title": "Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash",
+          "epss0": 0.00296,
+          "epss_peak": 0.16526,
+          "kev": false
+        }
+      ]
     },
     {
       "date": "2026-11-12",
@@ -9538,7 +9478,7 @@
       "total": 1629,
       "backfilled": 7,
       "net_total": 1622,
-      "kev": 2,
+      "kev": 3,
       "kev_lag_median": -3,
       "epss_p90": 0.00538,
       "epss_max": 0.71195,
@@ -9634,6 +9574,15 @@
           "title": "GeoServer: Unauthenticated WFS GetFeatureById XML injection",
           "epss0": 0.2124,
           "epss_peak": 0.40193,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-140097",
+          "vendor": "vitejs",
+          "product": "vite",
+          "title": "Vite: Remote code execution using `__vite-browser-external` virtual module",
+          "epss0": 0.01834,
+          "epss_peak": 0.01834,
           "kev": true
         }
       ]
@@ -10022,7 +9971,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00971,
+          "max": 0.13015,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10033,7 +10006,7 @@
           "product": "Applications Manager",
           "title": "Remote code execution",
           "epss0": 0.0944,
-          "epss_peak": 0.0944,
+          "epss_peak": 0.13015,
           "kev": false
         },
         {
@@ -10352,6 +10325,115 @@
           "epss0": 0.05589,
           "epss_peak": 0.05589,
           "kev": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "epss_model_version": "v2026.06.15",
+      "total": 1080,
+      "backfilled": 9,
+      "net_total": 1071,
+      "kev": 5,
+      "kev_lag_median": 0,
+      "epss_p90": 0.00996,
+      "epss_max": 0.04357,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00996,
+          "max": 0.04357,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-145717",
+          "vendor": "F5",
+          "product": "BIG-IP",
+          "title": "BIG-IP APM vulnerability",
+          "epss0": 0.04357,
+          "epss_peak": 0.04357,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-144435",
+          "vendor": "F5",
+          "product": "F5 AI Guardrails and Red Team",
+          "title": "F5 AI Guardrails and Red Team Vulnerability",
+          "epss0": 0.0249,
+          "epss_peak": 0.0249,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-131530",
+          "vendor": "Cisco",
+          "product": "Cisco Secure Email",
+          "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+          "epss0": 0.02379,
+          "epss_peak": 0.02379,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-147577",
+          "vendor": "Fortinet",
+          "product": "FortiAnalyzer",
+          "title": "",
+          "epss0": 0.00991,
+          "epss_peak": 0.00991,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-0342",
+          "vendor": "Palo Alto Networks",
+          "product": "Cloud NGFW",
+          "title": "PAN-OS: Improper Signature Validation Vulnerability",
+          "epss0": 0.00426,
+          "epss_peak": 0.00426,
+          "kev": true
         }
       ]
     }
