@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T03:26:10Z",
+  "generated": "2026-12-14T02:48:28Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,183 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-12-11",
-  "latest_epss_date": "2026-12-12",
+  "latest_epss_date": "2026-12-13",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 53137,
+    "total": 53441,
     "backfilled": 560,
-    "net_total": 52577,
-    "kev": 90,
+    "net_total": 52881,
+    "kev": 89,
     "cross10_pit": 17,
     "mature_horizon": 30,
-    "cross10_matured": 40,
+    "cross10_matured": 39,
     "matured_eligible_days": 62,
-    "matured_eligible_total": 33439
+    "matured_eligible_total": 34110
   },
   "days": [
-    {
-      "date": "2026-09-12",
-      "epss_model_version": "v2026.06.15",
-      "total": 94,
-      "backfilled": 0,
-      "net_total": 94,
-      "kev": 1,
-      "kev_lag_median": -1,
-      "epss_p90": 0.00335,
-      "epss_max": 0.01148,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00335,
-          "max": 0.01148,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00367,
-          "max": 0.14563,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00629,
-          "max": 0.92956,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 1,
-            "20": 1,
-            "25": 1,
-            "30": 1,
-            "35": 1,
-            "40": 1,
-            "45": 1,
-            "50": 1,
-            "55": 1,
-            "60": 1,
-            "65": 1,
-            "70": 1,
-            "75": 1,
-            "80": 1,
-            "85": 1,
-            "90": 1,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00461,
-          "max": 0.95495,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 1,
-            "20": 1,
-            "25": 1,
-            "30": 1,
-            "35": 1,
-            "40": 1,
-            "45": 1,
-            "50": 1,
-            "55": 1,
-            "60": 1,
-            "65": 1,
-            "70": 1,
-            "75": 1,
-            "80": 1,
-            "85": 1,
-            "90": 1,
-            "95": 1
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-85706",
-          "vendor": "GitLab",
-          "product": "GitLab",
-          "title": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in GitLab",
-          "epss0": 0.01148,
-          "epss_peak": 0.95495,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-78006",
-          "vendor": "stellarwp",
-          "product": "The Events Calendar",
-          "title": "The Events Calendar <= 6.17.4 - Unauthenticated PHP Object Injection to Remote Code Execution",
-          "epss0": 0.00778,
-          "epss_peak": 0.07338,
-          "kev": false
-        },
-        {
-          "id": "CVE-2026-78159",
-          "vendor": "stellarwp",
-          "product": "The Events Calendar",
-          "title": "The Events Calendar <= 6.17.3 - Unauthenticated Code Injection to Remote Code Execution via Widget 'classes' Map Callable Invocation",
-          "epss0": 0.00762,
-          "epss_peak": 0.05563,
-          "kev": false
-        }
-      ]
-    },
     {
       "date": "2026-09-13",
       "epss_model_version": "v2026.06.15",
@@ -429,7 +266,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00486,
+          "max": 0.38589,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -438,7 +299,7 @@
           "product": "Cisco Secure Email",
           "title": "Cisco Secure Email Gateway SQL Injection Vulnerability",
           "epss0": 0.02162,
-          "epss_peak": 0.29543,
+          "epss_peak": 0.38589,
           "kev": true
         }
       ]
@@ -1546,19 +1407,19 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-96652",
+          "id": "CVE-2026-96655",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server SSRF",
+          "title": "Plex Media Server arbitrary-host SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
         },
         {
-          "id": "CVE-2026-96655",
+          "id": "CVE-2026-96652",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server arbitrary-host SSRF",
+          "title": "Plex Media Server SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
@@ -4947,20 +4808,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109619",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via stale global state",
-          "epss0": 0.05757,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109618",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via OOM corruption",
           "epss0": 0.05307,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109619",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via stale global state",
+          "epss0": 0.05757,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7791,7 +7652,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00576,
+          "max": 0.0278,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": []
@@ -10086,7 +9971,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00728,
+          "max": 0.02101,
+          "coverage": 0.994,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10470,6 +10379,88 @@
           "title": "Unauthenticated OS command injection in snmp_mgr.cgi in Western Digital My Cloud OS 3",
           "epss0": 0.05029,
           "epss_peak": 0.05029,
+          "kev": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "epss_model_version": "v2026.06.15",
+      "total": 398,
+      "backfilled": 0,
+      "net_total": 398,
+      "kev": 0,
+      "kev_lag_median": null,
+      "epss_p90": 0.01052,
+      "epss_max": 0.0526,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.01052,
+          "max": 0.0526,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-35017",
+          "vendor": "Iocharger",
+          "product": "Iocharger firmware",
+          "title": "Iocharger firmware before 20261027 OS Command Injection via Web Management Interface",
+          "epss0": 0.0526,
+          "epss_peak": 0.0526,
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-22669",
+          "vendor": "Iocharger",
+          "product": "Iocharger firmware",
+          "title": "Iocharger firmware before 20261027 OS Command Injection via Bluetooth LE Command",
+          "epss0": 0.05228,
+          "epss_peak": 0.05228,
           "kev": false
         }
       ]
