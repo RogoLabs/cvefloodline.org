@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T09:01:35Z",
+  "generated": "2026-12-16T05:20:10Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,166 +9,21 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-12-11",
-  "latest_epss_date": "2026-12-14",
+  "kev_snapshot_date": "2026-12-15",
+  "latest_epss_date": "2026-12-15",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 53503,
-    "backfilled": 554,
-    "net_total": 52949,
-    "kev": 89,
-    "cross10_pit": 17,
+    "total": 52899,
+    "backfilled": 520,
+    "net_total": 52379,
+    "kev": 90,
+    "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 39,
+    "cross10_matured": 38,
     "matured_eligible_days": 62,
-    "matured_eligible_total": 34044
+    "matured_eligible_total": 33378
   },
   "days": [
-    {
-      "date": "2026-09-14",
-      "epss_model_version": "v2026.06.15",
-      "total": 777,
-      "backfilled": 34,
-      "net_total": 743,
-      "kev": 1,
-      "kev_lag_median": 0,
-      "epss_p90": 0.00482,
-      "epss_max": 0.02802,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00482,
-          "max": 0.02802,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00496,
-          "max": 0.02802,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00659,
-          "max": 0.29543,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 1,
-            "20": 1,
-            "25": 1,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00486,
-          "max": 0.38589,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 1,
-            "20": 1,
-            "25": 1,
-            "30": 1,
-            "35": 1,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-76461",
-          "vendor": "Cisco",
-          "product": "Cisco Secure Email",
-          "title": "Cisco Secure Email Gateway SQL Injection Vulnerability",
-          "epss0": 0.02162,
-          "epss_peak": 0.38589,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-09-15",
       "epss_model_version": "v2026.06.15",
@@ -421,7 +276,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00697,
+          "max": 0.75984,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 1,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -430,7 +309,7 @@
           "product": "Cisco Identity Services Engine Software",
           "title": "Cisco Identity Services Engine Authentication Bypass Vulnerability",
           "epss0": 0.00915,
-          "epss_peak": 0.14026,
+          "epss_peak": 0.75984,
           "kev": true
         },
         {
@@ -440,6 +319,15 @@
           "title": "Unauthenticated remote crash of named via a single DoH SIG(0) request",
           "epss0": 0.0048,
           "epss_peak": 0.06558,
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-59823",
+          "vendor": "BerriAI",
+          "product": "litellm",
+          "title": "LiteLLM: Server-side request forgery via the `user_config` request parameter in LiteLLM Proxy",
+          "epss0": 0.00439,
+          "epss_peak": 0.05467,
           "kev": false
         }
       ]
@@ -1296,19 +1184,19 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-96652",
+          "id": "CVE-2026-96655",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server SSRF",
+          "title": "Plex Media Server arbitrary-host SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
         },
         {
-          "id": "CVE-2026-96655",
+          "id": "CVE-2026-96652",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server arbitrary-host SSRF",
+          "title": "Plex Media Server SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
@@ -4697,20 +4585,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109619",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via stale global state",
-          "epss0": 0.05757,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109618",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via OOM corruption",
           "epss0": 0.05307,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109619",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via stale global state",
+          "epss0": 0.05757,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7763,7 +7651,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00584,
+          "max": 0.02599,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": []
@@ -8822,7 +8734,7 @@
       "total": 561,
       "backfilled": 2,
       "net_total": 559,
-      "kev": 2,
+      "kev": 3,
       "kev_lag_median": 1,
       "epss_p90": 0.00687,
       "epss_max": 0.11053,
@@ -8903,6 +8815,15 @@
       },
       "named": [
         {
+          "id": "CVE-2026-123903",
+          "vendor": "VMware",
+          "product": "VMware vCenter Server",
+          "title": "vCenter authentication-bypass vulnerability",
+          "epss0": 0.00614,
+          "epss_peak": 0.20709,
+          "kev": true
+        },
+        {
           "id": "CVE-2026-132165",
           "vendor": "Drupal",
           "product": "Drupal core",
@@ -8919,15 +8840,6 @@
           "epss0": 0.01014,
           "epss_peak": 0.05559,
           "kev": true
-        },
-        {
-          "id": "CVE-2026-123903",
-          "vendor": "VMware",
-          "product": "VMware vCenter Server",
-          "title": "vCenter authentication-bypass vulnerability",
-          "epss0": 0.00614,
-          "epss_peak": 0.20709,
-          "kev": false
         }
       ]
     },
@@ -9920,8 +9832,8 @@
       "total": 826,
       "backfilled": 2,
       "net_total": 824,
-      "kev": 1,
-      "kev_lag_median": 0,
+      "kev": 2,
+      "kev_lag_median": 8,
       "epss_p90": 0.00729,
       "epss_max": 0.03058,
       "coverage": 1.0,
@@ -10010,6 +9922,15 @@
           "kev": true
         },
         {
+          "id": "CVE-2026-142119",
+          "vendor": "OnlyOffice",
+          "product": "OnlyOffice Workspace",
+          "title": "Unauthenticated Remote Code Execution Through ASP.NET ViewState",
+          "epss0": 0.00911,
+          "epss_peak": 0.01264,
+          "kev": true
+        },
+        {
           "id": "CVE-2026-125690",
           "vendor": "TeamViewer",
           "product": "Full Client",
@@ -10077,7 +9998,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.0098,
+          "max": 0.99992,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 4,
+            "15": 3,
+            "20": 3,
+            "25": 2,
+            "30": 2,
+            "35": 2,
+            "40": 2,
+            "45": 2,
+            "50": 2,
+            "55": 2,
+            "60": 2,
+            "65": 2,
+            "70": 2,
+            "75": 1,
+            "80": 1,
+            "85": 1,
+            "90": 1,
+            "95": 1
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10088,8 +10033,17 @@
           "product": "Microsoft .NET Framework 3.5",
           "title": ".NET Framework Remote Code Execution Vulnerability",
           "epss0": 0.09176,
-          "epss_peak": 0.09176,
+          "epss_peak": 0.99992,
           "kev": true
+        },
+        {
+          "id": "CVE-2026-145705",
+          "vendor": "Microsoft",
+          "product": "Windows 10 Version 1809",
+          "title": "HTTP.sys Information Disclosure Vulnerability",
+          "epss0": 0.01317,
+          "epss_peak": 0.72903,
+          "kev": false
         },
         {
           "id": "CVE-2026-129245",
@@ -10116,15 +10070,6 @@
           "title": "GeoServer: WFS stored query exception discloses data directory path",
           "epss0": 0.05621,
           "epss_peak": 0.05621,
-          "kev": false
-        },
-        {
-          "id": "CVE-2026-135353",
-          "vendor": "Microsoft",
-          "product": "Windows 10 Version 1607",
-          "title": "Windows OLE Remote Code Execution Vulnerability",
-          "epss0": 0.05589,
-          "epss_peak": 0.05589,
           "kev": false
         }
       ]
@@ -10473,6 +10418,79 @@
         "90": null
       },
       "named": []
+    },
+    {
+      "date": "2026-12-13",
+      "epss_model_version": "v2026.06.15",
+      "total": 173,
+      "backfilled": 0,
+      "net_total": 173,
+      "kev": 0,
+      "kev_lag_median": null,
+      "epss_p90": 0.00694,
+      "epss_max": 0.1015,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 1,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00694,
+          "max": 0.1015,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-151073",
+          "vendor": "D-Link",
+          "product": "DIR-820LW",
+          "title": "D-Link DIR-820LW through 1.01ALB12 OS Command Injection via api_page",
+          "epss0": 0.1015,
+          "epss_peak": 0.1015,
+          "kev": false
+        }
+      ]
     }
   ]
 }
