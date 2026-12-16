@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T05:20:10Z",
+  "generated": "2026-12-16T20:30:54Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,19 +9,19 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-12-15",
-  "latest_epss_date": "2026-12-15",
+  "kev_snapshot_date": "2026-12-16",
+  "latest_epss_date": "2026-12-16",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
     "total": 52899,
     "backfilled": 520,
     "net_total": 52379,
-    "kev": 90,
+    "kev": 93,
     "cross10_pit": 18,
     "mature_horizon": 30,
     "cross10_matured": 38,
-    "matured_eligible_days": 62,
-    "matured_eligible_total": 33378
+    "matured_eligible_days": 63,
+    "matured_eligible_total": 33733
   },
   "days": [
     {
@@ -439,7 +439,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00491,
+          "max": 0.05006,
+          "coverage": 0.9952,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -448,8 +472,17 @@
           "product": "Acronis Backup plugin for cPanel & WHM",
           "title": "",
           "epss0": 0.00281,
-          "epss_peak": 0.00281,
+          "epss_peak": 0.00295,
           "kev": true
+        },
+        {
+          "id": "CVE-2026-45140",
+          "vendor": "chamilo",
+          "product": "chamilo-lms",
+          "title": "Chamilo LMS CStudio upload flow allows unauthenticated remote code execution",
+          "epss0": 0.00976,
+          "epss_peak": 0.05006,
+          "kev": false
         }
       ]
     },
@@ -1061,7 +1094,7 @@
       "total": 472,
       "backfilled": 3,
       "net_total": 469,
-      "kev": 4,
+      "kev": 5,
       "kev_lag_median": 27,
       "epss_p90": 0.00506,
       "epss_max": 0.03725,
@@ -1199,6 +1232,15 @@
           "title": "Plex Media Server SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-86934",
+          "vendor": "Claris",
+          "product": "FileMaker Server",
+          "title": "",
+          "epss0": 0.00148,
+          "epss_peak": 0.00332,
           "kev": true
         }
       ]
@@ -4585,20 +4627,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109618",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via OOM corruption",
-          "epss0": 0.05307,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109619",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via stale global state",
           "epss0": 0.05757,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109618",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via OOM corruption",
+          "epss0": 0.05307,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -6927,7 +6969,7 @@
       "total": 2064,
       "backfilled": 15,
       "net_total": 2049,
-      "kev": 2,
+      "kev": 3,
       "kev_lag_median": 0,
       "epss_p90": 0.00948,
       "epss_max": 0.0388,
@@ -7047,6 +7089,15 @@
           "title": "",
           "epss0": 0.00962,
           "epss_peak": 0.068,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-120017",
+          "vendor": "SAP_SE",
+          "product": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+          "title": "Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
+          "epss0": 0.00259,
+          "epss_peak": 0.0044,
           "kev": true
         },
         {
@@ -7762,7 +7813,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00536,
+          "max": 0.01743,
+          "coverage": 0.9972,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": []
@@ -10080,8 +10155,8 @@
       "total": 1080,
       "backfilled": 9,
       "net_total": 1071,
-      "kev": 5,
-      "kev_lag_median": 0,
+      "kev": 6,
+      "kev_lag_median": 1,
       "epss_p90": 0.00996,
       "epss_max": 0.04357,
       "coverage": 1.0,
@@ -10131,7 +10206,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.01079,
+          "max": 0.1246,
+          "coverage": 0.9991,
+          "thresholds": {
+            "10": 1,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10142,16 +10241,7 @@
           "product": "BIG-IP",
           "title": "BIG-IP APM vulnerability",
           "epss0": 0.04357,
-          "epss_peak": 0.04357,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-144435",
-          "vendor": "F5",
-          "product": "F5 AI Guardrails and Red Team",
-          "title": "F5 AI Guardrails and Red Team Vulnerability",
-          "epss0": 0.0249,
-          "epss_peak": 0.0249,
+          "epss_peak": 0.1246,
           "kev": true
         },
         {
@@ -10160,16 +10250,16 @@
           "product": "Cisco Secure Email",
           "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
           "epss0": 0.02379,
-          "epss_peak": 0.02379,
+          "epss_peak": 0.09974,
           "kev": true
         },
         {
-          "id": "CVE-2026-147577",
-          "vendor": "Fortinet",
-          "product": "FortiAnalyzer",
-          "title": "",
-          "epss0": 0.00991,
-          "epss_peak": 0.00991,
+          "id": "CVE-2026-144435",
+          "vendor": "F5",
+          "product": "F5 AI Guardrails and Red Team",
+          "title": "F5 AI Guardrails and Red Team Vulnerability",
+          "epss0": 0.0249,
+          "epss_peak": 0.05105,
           "kev": true
         },
         {
@@ -10178,7 +10268,16 @@
           "product": "Cloud NGFW",
           "title": "PAN-OS: Improper Signature Validation Vulnerability",
           "epss0": 0.00426,
-          "epss_peak": 0.00426,
+          "epss_peak": 0.04324,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-147577",
+          "vendor": "Fortinet",
+          "product": "FortiAnalyzer",
+          "title": "",
+          "epss0": 0.00991,
+          "epss_peak": 0.04002,
           "kev": true
         }
       ]
