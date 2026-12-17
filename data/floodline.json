@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:30:54Z",
+  "generated": "2026-12-17T17:24:22Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,165 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-12-16",
-  "latest_epss_date": "2026-12-16",
+  "latest_epss_date": "2026-12-17",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 52899,
-    "backfilled": 520,
-    "net_total": 52379,
+    "total": 52294,
+    "backfilled": 513,
+    "net_total": 51781,
     "kev": 93,
     "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 38,
+    "cross10_matured": 40,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 33733
+    "matured_eligible_total": 33557
   },
   "days": [
-    {
-      "date": "2026-09-15",
-      "epss_model_version": "v2026.06.15",
-      "total": 1423,
-      "backfilled": 9,
-      "net_total": 1414,
-      "kev": 1,
-      "kev_lag_median": 1,
-      "epss_p90": 0.00479,
-      "epss_max": 0.04107,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00479,
-          "max": 0.04107,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00456,
-          "max": 0.04107,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00539,
-          "max": 0.04534,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00462,
-          "max": 0.04534,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-58704",
-          "vendor": "Google",
-          "product": "Android",
-          "title": "",
-          "epss0": 0.00112,
-          "epss_peak": 0.00625,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-09-16",
       "epss_model_version": "v2026.06.15",
@@ -593,7 +448,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00639,
+          "max": 0.04941,
+          "coverage": 0.9922,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": []
     },
@@ -1217,19 +1096,19 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-96655",
+          "id": "CVE-2026-96652",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server arbitrary-host SSRF",
+          "title": "Plex Media Server SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
         },
         {
-          "id": "CVE-2026-96652",
+          "id": "CVE-2026-96655",
           "vendor": "Plex",
           "product": "Media Server",
-          "title": "Plex Media Server SSRF",
+          "title": "Plex Media Server arbitrary-host SSRF",
           "epss0": 0.00199,
           "epss_peak": 0.00455,
           "kev": true
@@ -7924,7 +7803,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00461,
+          "max": 0.71965,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 2,
+            "20": 2,
+            "25": 2,
+            "30": 2,
+            "35": 2,
+            "40": 2,
+            "45": 2,
+            "50": 2,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -7934,7 +7837,7 @@
           "product": "Apache Roller",
           "title": "Apache Roller: Unauthenticated deserialization in the XML-RPC endpoint (releases before 6.1.5)",
           "epss0": 0.0164,
-          "epss_peak": 0.40069,
+          "epss_peak": 0.51769,
           "kev": true
         },
         {
@@ -7943,7 +7846,7 @@
           "product": "TYPO3 CMS",
           "title": "TYPO3 CMS - Information Disclosure in Form Framework",
           "epss0": 0.00524,
-          "epss_peak": 0.00524,
+          "epss_peak": 0.0092,
           "kev": true
         },
         {
@@ -7952,7 +7855,7 @@
           "product": "Oracle Java SE",
           "title": "",
           "epss0": 0.00734,
-          "epss_peak": 0.59265,
+          "epss_peak": 0.71965,
           "kev": false
         }
       ]
@@ -10022,8 +9925,8 @@
       "total": 2752,
       "backfilled": 5,
       "net_total": 2747,
-      "kev": 1,
-      "kev_lag_median": 1,
+      "kev": 2,
+      "kev_lag_median": 8,
       "epss_p90": 0.00972,
       "epss_max": 0.21634,
       "coverage": 1.0,
@@ -10118,7 +10021,7 @@
           "title": "HTTP.sys Information Disclosure Vulnerability",
           "epss0": 0.01317,
           "epss_peak": 0.72903,
-          "kev": false
+          "kev": true
         },
         {
           "id": "CVE-2026-129245",
@@ -10339,7 +10242,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.01121,
+          "max": 0.98573,
+          "coverage": 0.9988,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 1,
+            "80": 1,
+            "85": 1,
+            "90": 1,
+            "95": 1
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10350,8 +10277,17 @@
           "product": "Windows 10 Version 1607",
           "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
           "epss0": 0.09476,
-          "epss_peak": 0.09476,
+          "epss_peak": 0.98573,
           "kev": true
+        },
+        {
+          "id": "CVE-2026-116625",
+          "vendor": "dgamoni",
+          "product": "LocateAndFilter",
+          "title": "LocateAndFilter <= 1.7.1 - Unauthenticated Remote Code Execution via 'locate-anything-marker-symbol' Parameter",
+          "epss0": 0.01182,
+          "epss_peak": 0.0614,
+          "kev": false
         },
         {
           "id": "CVE-2026-100285",
@@ -10590,6 +10526,69 @@
           "kev": false
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "epss_model_version": "v2026.06.15",
+      "total": 818,
+      "backfilled": 2,
+      "net_total": 816,
+      "kev": 0,
+      "kev_lag_median": null,
+      "epss_p90": 0.00607,
+      "epss_max": 0.0427,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00607,
+          "max": 0.0427,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": []
     }
   ]
 }
