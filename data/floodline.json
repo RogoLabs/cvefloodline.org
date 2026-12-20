@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:10:22Z",
+  "generated": "2026-12-20T16:26:47Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,155 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-12-18",
-  "latest_epss_date": "2026-12-19",
+  "latest_epss_date": "2026-12-20",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 52506,
-    "backfilled": 510,
-    "net_total": 51996,
-    "kev": 91,
+    "total": 52824,
+    "backfilled": 512,
+    "net_total": 52312,
+    "kev": 95,
     "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 55,
+    "cross10_matured": 56,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 33383
+    "matured_eligible_total": 33636
   },
   "days": [
-    {
-      "date": "2026-09-18",
-      "epss_model_version": "v2026.06.15",
-      "total": 514,
-      "backfilled": 24,
-      "net_total": 490,
-      "kev": 0,
-      "kev_lag_median": null,
-      "epss_p90": 0.00524,
-      "epss_max": 0.01896,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00524,
-          "max": 0.01896,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00711,
-          "max": 0.01896,
-          "coverage": 0.9961,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00719,
-          "max": 0.02559,
-          "coverage": 0.9961,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00639,
-          "max": 0.04941,
-          "coverage": 0.9922,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": []
-    },
     {
       "date": "2026-09-19",
       "epss_model_version": "v2026.06.15",
@@ -546,7 +411,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00552,
+          "max": 0.02385,
+          "coverage": 0.9965,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": []
     },
@@ -4237,20 +4126,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109619",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via stale global state",
-          "epss0": 0.05757,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109618",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via OOM corruption",
           "epss0": 0.05307,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109619",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via stale global state",
+          "epss0": 0.05757,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7987,7 +7876,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00805,
+          "max": 0.78206,
+          "coverage": 0.9987,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 1,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -7997,7 +7910,7 @@
           "product": "MONAI Label",
           "title": "",
           "epss0": 0.03131,
-          "epss_peak": 0.27157,
+          "epss_peak": 0.78206,
           "kev": true
         },
         {
@@ -8006,7 +7919,7 @@
           "product": "WhatsApp Business for Android",
           "title": "",
           "epss0": 0.0048,
-          "epss_peak": 0.0048,
+          "epss_peak": 0.02656,
           "kev": true
         },
         {
@@ -10329,7 +10242,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00824,
+          "max": 0.05193,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10549,6 +10486,106 @@
           "title": "Unauthenticated Command Execution via Mail Log Interpretation in Barracuda Email Security Gateway",
           "epss0": 0.01145,
           "epss_peak": 0.01145,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "epss_model_version": "v2026.06.15",
+      "total": 832,
+      "backfilled": 26,
+      "net_total": 806,
+      "kev": 4,
+      "kev_lag_median": 1,
+      "epss_p90": 0.00733,
+      "epss_max": 0.02638,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00733,
+          "max": 0.02638,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-133146",
+          "vendor": "Ping Identity",
+          "product": "PingAM",
+          "title": "Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
+          "epss0": 0.0085,
+          "epss_peak": 0.0085,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-152079",
+          "vendor": "Acronis",
+          "product": "Acronis Backup plugin for cPanel & WHM",
+          "title": "",
+          "epss0": 0.00818,
+          "epss_peak": 0.00818,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-154269",
+          "vendor": "Drupal",
+          "product": "Drupal core",
+          "title": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020",
+          "epss0": 0.00604,
+          "epss_peak": 0.00604,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-152070",
+          "vendor": "Acronis",
+          "product": "Acronis Backup plugin for cPanel & WHM",
+          "title": "",
+          "epss0": 0.0014,
+          "epss_peak": 0.0014,
           "kev": true
         }
       ]
