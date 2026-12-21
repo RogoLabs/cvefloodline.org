@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T16:26:47Z",
+  "generated": "2026-12-21T20:30:52Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,155 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-12-18",
-  "latest_epss_date": "2026-12-20",
+  "latest_epss_date": "2026-12-21",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 52824,
+    "total": 53360,
     "backfilled": 512,
-    "net_total": 52312,
-    "kev": 95,
+    "net_total": 52848,
+    "kev": 103,
     "cross10_pit": 18,
     "mature_horizon": 30,
     "cross10_matured": 56,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 33636
+    "matured_eligible_total": 33877
   },
   "days": [
-    {
-      "date": "2026-09-19",
-      "epss_model_version": "v2026.06.15",
-      "total": 103,
-      "backfilled": 1,
-      "net_total": 102,
-      "kev": 0,
-      "kev_lag_median": null,
-      "epss_p90": 0.00398,
-      "epss_max": 0.0188,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00398,
-          "max": 0.0188,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00656,
-          "max": 0.0391,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00656,
-          "max": 0.0391,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00498,
-          "max": 0.0391,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": []
-    },
     {
       "date": "2026-09-20",
       "epss_model_version": "v2026.06.15",
@@ -546,25 +411,49 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00592,
+          "max": 0.95769,
+          "coverage": 0.9956,
+          "thresholds": {
+            "10": 3,
+            "15": 3,
+            "20": 3,
+            "25": 3,
+            "30": 3,
+            "35": 3,
+            "40": 3,
+            "45": 3,
+            "50": 3,
+            "55": 3,
+            "60": 3,
+            "65": 3,
+            "70": 2,
+            "75": 2,
+            "80": 2,
+            "85": 2,
+            "90": 2,
+            "95": 1
+          }
+        }
       },
       "named": [
-        {
-          "id": "CVE-2026-93616",
-          "vendor": "checkpoint",
-          "product": "Quantum Security Management",
-          "title": "Directory Traversal and File upload allows execution of arbitrary script on the Management Server",
-          "epss0": 0.02422,
-          "epss_peak": 0.75872,
-          "kev": true
-        },
         {
           "id": "CVE-2026-87902",
           "vendor": "WordPress",
           "product": "WordPress",
           "title": "",
           "epss0": 0.0042,
-          "epss_peak": 0.39979,
+          "epss_peak": 0.95769,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-93616",
+          "vendor": "checkpoint",
+          "product": "Quantum Security Management",
+          "title": "Directory Traversal and File upload allows execution of arbitrary script on the Management Server",
+          "epss0": 0.02422,
+          "epss_peak": 0.91605,
           "kev": true
         },
         {
@@ -573,7 +462,7 @@
           "product": "BIG-IP",
           "title": "BIG-IP APM OAuth vulnerability",
           "epss0": 0.01391,
-          "epss_peak": 0.02226,
+          "epss_peak": 0.66638,
           "kev": true
         },
         {
@@ -582,7 +471,7 @@
           "product": "VeloCloud Orchestrator (VCO) On-Prem",
           "title": "Security Advisory 0183",
           "epss0": 0.00424,
-          "epss_peak": 0.01062,
+          "epss_peak": 0.01384,
           "kev": true
         }
       ]
@@ -4126,20 +4015,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109618",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via OOM corruption",
-          "epss0": 0.05307,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109619",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via stale global state",
           "epss0": 0.05757,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109618",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via OOM corruption",
+          "epss0": 0.05307,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -8015,7 +7904,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00731,
+          "max": 0.03205,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": []
@@ -10339,7 +10252,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00819,
+          "max": 0.04654,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10586,6 +10523,115 @@
           "title": "",
           "epss0": 0.0014,
           "epss_peak": 0.0014,
+          "kev": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "epss_model_version": "v2026.06.15",
+      "total": 639,
+      "backfilled": 1,
+      "net_total": 638,
+      "kev": 8,
+      "kev_lag_median": 0,
+      "epss_p90": 0.00844,
+      "epss_max": 0.05255,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00844,
+          "max": 0.05255,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-146859",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "title": "",
+          "epss0": 0.03403,
+          "epss_peak": 0.03403,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-155112",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "title": "",
+          "epss0": 0.03215,
+          "epss_peak": 0.03215,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-146888",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "title": "",
+          "epss0": 0.03068,
+          "epss_peak": 0.03068,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-146868",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "title": "",
+          "epss0": 0.02095,
+          "epss_peak": 0.02095,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-146857",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "title": "",
+          "epss0": 0.01649,
+          "epss_peak": 0.01649,
           "kev": true
         }
       ]
