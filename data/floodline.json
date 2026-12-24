@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T18:20:40Z",
+  "generated": "2026-12-24T17:59:56Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,192 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-12-23",
-  "latest_epss_date": "2026-12-23",
+  "latest_epss_date": "2026-12-24",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 53568,
-    "backfilled": 509,
-    "net_total": 53059,
-    "kev": 104,
+    "total": 53788,
+    "backfilled": 501,
+    "net_total": 53287,
+    "kev": 103,
     "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 58,
+    "cross10_matured": 56,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 34087
+    "matured_eligible_total": 34502
   },
   "days": [
-    {
-      "date": "2026-09-22",
-      "epss_model_version": "v2026.06.15",
-      "total": 455,
-      "backfilled": 8,
-      "net_total": 447,
-      "kev": 4,
-      "kev_lag_median": 0,
-      "epss_p90": 0.0097,
-      "epss_max": 0.04459,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.0097,
-          "max": 0.04459,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00832,
-          "max": 0.19756,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 2,
-            "15": 2,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00763,
-          "max": 0.75872,
-          "coverage": 0.9956,
-          "thresholds": {
-            "10": 2,
-            "15": 2,
-            "20": 2,
-            "25": 2,
-            "30": 2,
-            "35": 2,
-            "40": 1,
-            "45": 1,
-            "50": 1,
-            "55": 1,
-            "60": 1,
-            "65": 1,
-            "70": 1,
-            "75": 1,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00592,
-          "max": 0.95769,
-          "coverage": 0.9956,
-          "thresholds": {
-            "10": 3,
-            "15": 3,
-            "20": 3,
-            "25": 3,
-            "30": 3,
-            "35": 3,
-            "40": 3,
-            "45": 3,
-            "50": 3,
-            "55": 3,
-            "60": 3,
-            "65": 3,
-            "70": 2,
-            "75": 2,
-            "80": 2,
-            "85": 2,
-            "90": 2,
-            "95": 1
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-87902",
-          "vendor": "WordPress",
-          "product": "WordPress",
-          "title": "",
-          "epss0": 0.0042,
-          "epss_peak": 0.95769,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-93616",
-          "vendor": "checkpoint",
-          "product": "Quantum Security Management",
-          "title": "Directory Traversal and File upload allows execution of arbitrary script on the Management Server",
-          "epss0": 0.02422,
-          "epss_peak": 0.91605,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-94127",
-          "vendor": "F5",
-          "product": "BIG-IP",
-          "title": "BIG-IP APM OAuth vulnerability",
-          "epss0": 0.01391,
-          "epss_peak": 0.66638,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-93952",
-          "vendor": "Arista Networks",
-          "product": "VeloCloud Orchestrator (VCO) On-Prem",
-          "title": "Security Advisory 0183",
-          "epss0": 0.00424,
-          "epss_peak": 0.01384,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-09-23",
       "epss_model_version": "v2026.06.15",
@@ -629,7 +457,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00419,
+          "max": 0.02961,
+          "coverage": 0.9956,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": []
     },
@@ -8044,7 +7896,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00927,
+          "max": 0.04937,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": []
@@ -10377,18 +10253,42 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.01137,
+          "max": 0.17675,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 1,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
       "named": [
         {
-          "id": "CVE-2026-133146",
-          "vendor": "Ping Identity",
-          "product": "PingAM",
-          "title": "Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
-          "epss0": 0.0085,
-          "epss_peak": 0.0085,
+          "id": "CVE-2026-154269",
+          "vendor": "Drupal",
+          "product": "Drupal core",
+          "title": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020",
+          "epss0": 0.00604,
+          "epss_peak": 0.11303,
           "kev": true
         },
         {
@@ -10397,7 +10297,16 @@
           "product": "Acronis Backup plugin for cPanel & WHM",
           "title": "",
           "epss0": 0.00818,
-          "epss_peak": 0.00818,
+          "epss_peak": 0.03462,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-133146",
+          "vendor": "Ping Identity",
+          "product": "PingAM",
+          "title": "Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
+          "epss0": 0.0085,
+          "epss_peak": 0.02874,
           "kev": true
         },
         {
@@ -10406,16 +10315,7 @@
           "product": "ServiceNow AI Platform",
           "title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform",
           "epss0": 0.00624,
-          "epss_peak": 0.00624,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-154269",
-          "vendor": "Drupal",
-          "product": "Drupal core",
-          "title": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020",
-          "epss0": 0.00604,
-          "epss_peak": 0.00604,
+          "epss_peak": 0.02836,
           "kev": true
         },
         {
@@ -10424,7 +10324,7 @@
           "product": "Acronis Backup plugin for cPanel & WHM",
           "title": "",
           "epss0": 0.0014,
-          "epss_peak": 0.0014,
+          "epss_peak": 0.01,
           "kev": true
         }
       ]
@@ -10663,6 +10563,106 @@
         "90": null
       },
       "named": []
+    },
+    {
+      "date": "2026-12-21",
+      "epss_model_version": "v2026.06.15",
+      "total": 675,
+      "backfilled": 0,
+      "net_total": 675,
+      "kev": 3,
+      "kev_lag_median": 2,
+      "epss_p90": 0.00952,
+      "epss_max": 0.06175,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00952,
+          "max": 0.06175,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-156441",
+          "vendor": "Quantum",
+          "product": "CatDV",
+          "title": "",
+          "epss0": 0.00597,
+          "epss_peak": 0.00597,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-156442",
+          "vendor": "Quantum",
+          "product": "CatDV",
+          "title": "",
+          "epss0": 0.00466,
+          "epss_peak": 0.00466,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-145459",
+          "vendor": "Apple",
+          "product": "iOS and iPadOS",
+          "title": "",
+          "epss0": 0.00355,
+          "epss_peak": 0.00355,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-154683",
+          "vendor": "joomcoder.com",
+          "product": "JoomCCK extension for Joomla",
+          "title": "Joomla Extension - joomcoder.com - Unauthenticated OS command injection in Audio field in JoomCCK extension 1.0-6.4.4",
+          "epss0": 0.06175,
+          "epss_peak": 0.06175,
+          "kev": false
+        }
+      ]
     }
   ]
 }
