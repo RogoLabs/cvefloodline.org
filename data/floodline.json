@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:00:45Z",
+  "generated": "2026-12-26T17:03:30Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,165 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-12-23",
-  "latest_epss_date": "2026-12-25",
+  "latest_epss_date": "2026-12-26",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 54533,
-    "backfilled": 512,
-    "net_total": 54021,
-    "kev": 98,
+    "total": 54708,
+    "backfilled": 514,
+    "net_total": 54194,
+    "kev": 99,
     "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 57,
+    "cross10_matured": 60,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 34629
+    "matured_eligible_total": 34638
   },
   "days": [
-    {
-      "date": "2026-09-24",
-      "epss_model_version": "v2026.06.15",
-      "total": 552,
-      "backfilled": 1,
-      "net_total": 551,
-      "kev": 0,
-      "kev_lag_median": null,
-      "epss_p90": 0.0037,
-      "epss_max": 0.0235,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.0037,
-          "max": 0.0235,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00383,
-          "max": 0.02868,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00388,
-          "max": 0.02868,
-          "coverage": 0.9982,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00424,
-          "max": 0.06604,
-          "coverage": 0.9982,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-97359",
-          "vendor": "rejetto",
-          "product": "hfs2",
-          "title": "HFS2 2.4.0 RCE via Multipart Upload Filename Template Injection",
-          "epss0": 0.00779,
-          "epss_peak": 0.06604,
-          "kev": false
-        }
-      ]
-    },
     {
       "date": "2026-09-25",
       "epss_model_version": "v2026.06.15",
@@ -546,7 +401,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00615,
+          "max": 0.83116,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 2,
+            "20": 2,
+            "25": 2,
+            "30": 2,
+            "35": 2,
+            "40": 2,
+            "45": 2,
+            "50": 2,
+            "55": 2,
+            "60": 2,
+            "65": 2,
+            "70": 2,
+            "75": 2,
+            "80": 2,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -555,7 +434,7 @@
           "product": "ADC",
           "title": "A remote code execution vulnerability exists due to improper input validation, which can allow an unauthenticated attacker to execute arbitrary commands",
           "epss0": 0.01026,
-          "epss_peak": 0.8216,
+          "epss_peak": 0.83116,
           "kev": true
         },
         {
@@ -564,7 +443,7 @@
           "product": "ADC",
           "title": "Memory overflow vulnerability leading to Remote Code Execution or Denial of Service",
           "epss0": 0.01238,
-          "epss_peak": 0.78162,
+          "epss_peak": 0.80799,
           "kev": true
         }
       ]
@@ -3488,20 +3367,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109618",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via OOM corruption",
-          "epss0": 0.05307,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109619",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via stale global state",
           "epss0": 0.05757,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109618",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via OOM corruption",
+          "epss0": 0.05307,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7971,26 +7850,50 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00917,
+          "max": 0.93866,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 3,
+            "15": 3,
+            "20": 3,
+            "25": 3,
+            "30": 3,
+            "35": 3,
+            "40": 3,
+            "45": 3,
+            "50": 3,
+            "55": 3,
+            "60": 3,
+            "65": 3,
+            "70": 2,
+            "75": 2,
+            "80": 2,
+            "85": 1,
+            "90": 1,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
-        {
-          "id": "CVE-2026-123903",
-          "vendor": "VMware",
-          "product": "VMware vCenter Server",
-          "title": "vCenter authentication-bypass vulnerability",
-          "epss0": 0.00614,
-          "epss_peak": 0.20709,
-          "kev": true
-        },
         {
           "id": "CVE-2026-132165",
           "vendor": "Drupal",
           "product": "Drupal core",
           "title": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017",
           "epss0": 0.11053,
-          "epss_peak": 0.14544,
+          "epss_peak": 0.93866,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-123903",
+          "vendor": "VMware",
+          "product": "VMware vCenter Server",
+          "title": "vCenter authentication-bypass vulnerability",
+          "epss0": 0.00614,
+          "epss_peak": 0.83139,
           "kev": true
         },
         {
@@ -7999,7 +7902,7 @@
           "product": "Drupal core",
           "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
           "epss0": 0.01014,
-          "epss_peak": 0.05559,
+          "epss_peak": 0.65115,
           "kev": true
         }
       ]
@@ -10386,7 +10289,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00783,
+          "max": 0.01712,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10617,6 +10544,79 @@
         "90": null
       },
       "named": []
+    },
+    {
+      "date": "2026-12-23",
+      "epss_model_version": "v2026.06.15",
+      "total": 727,
+      "backfilled": 3,
+      "net_total": 724,
+      "kev": 1,
+      "kev_lag_median": 0,
+      "epss_p90": 0.00656,
+      "epss_max": 0.04231,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00656,
+          "max": 0.04231,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-144980",
+          "vendor": "Six Apart Ltd.",
+          "product": "Movable Type",
+          "title": "",
+          "epss0": 0.00759,
+          "epss_peak": 0.00759,
+          "kev": true
+        }
+      ]
     }
   ]
 }
