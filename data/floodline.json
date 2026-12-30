@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T19:19:16Z",
+  "generated": "2026-12-30T18:49:14Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,184 +9,21 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-12-29",
-  "latest_epss_date": "2026-12-29",
+  "kev_snapshot_date": "2026-12-30",
+  "latest_epss_date": "2026-12-30",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 54381,
+    "total": 54405,
     "backfilled": 510,
-    "net_total": 53871,
-    "kev": 101,
+    "net_total": 53895,
+    "kev": 105,
     "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 59,
+    "cross10_matured": 61,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 34095
+    "matured_eligible_total": 35411
   },
   "days": [
-    {
-      "date": "2026-09-28",
-      "epss_model_version": "v2026.06.15",
-      "total": 313,
-      "backfilled": 2,
-      "net_total": 311,
-      "kev": 1,
-      "kev_lag_median": 1,
-      "epss_p90": 0.0076,
-      "epss_max": 0.06991,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.0076,
-          "max": 0.06991,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.0076,
-          "max": 0.06991,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00771,
-          "max": 0.26166,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 1,
-            "15": 1,
-            "20": 1,
-            "25": 1,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00804,
-          "max": 0.27372,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 2,
-            "15": 2,
-            "20": 1,
-            "25": 1,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-86950",
-          "vendor": "Apple",
-          "product": "iOS and iPadOS",
-          "title": "",
-          "epss0": 0.00812,
-          "epss_peak": 0.27372,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-12267",
-          "vendor": "Zohocorp",
-          "product": "DDI Central",
-          "title": "Authenticated PowerShell Injection in DNS Query Resolution Policy leads to RCE",
-          "epss0": 0.03602,
-          "epss_peak": 0.16808,
-          "kev": false
-        },
-        {
-          "id": "CVE-2026-12269",
-          "vendor": "Zohocorp",
-          "product": "DDI Central",
-          "title": "Authenticated File Write to RCE via keepalived in DDI Central",
-          "epss0": 0.06991,
-          "epss_peak": 0.06991,
-          "kev": false
-        }
-      ]
-    },
     {
       "date": "2026-09-29",
       "epss_model_version": "v2026.06.15",
@@ -592,7 +429,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00561,
+          "max": 0.48443,
+          "coverage": 0.9949,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -601,7 +462,7 @@
           "product": "FortiMail",
           "title": "",
           "epss0": 0.01779,
-          "epss_peak": 0.04573,
+          "epss_peak": 0.48443,
           "kev": true
         }
       ]
@@ -7989,10 +7850,43 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00703,
+          "max": 0.71814,
+          "coverage": 0.9994,
+          "thresholds": {
+            "10": 3,
+            "15": 3,
+            "20": 3,
+            "25": 3,
+            "30": 3,
+            "35": 3,
+            "40": 2,
+            "45": 2,
+            "50": 2,
+            "55": 2,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
+        {
+          "id": "CVE-2026-120705",
+          "vendor": "geoserver",
+          "product": "geoserver",
+          "title": "GeoServer: Unauthenticated WFS GetFeatureById XML injection",
+          "epss0": 0.2124,
+          "epss_peak": 0.71814,
+          "kev": true
+        },
         {
           "id": "CVE-2026-129243",
           "vendor": "geoserver",
@@ -8003,21 +7897,12 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-120705",
-          "vendor": "geoserver",
-          "product": "geoserver",
-          "title": "GeoServer: Unauthenticated WFS GetFeatureById XML injection",
-          "epss0": 0.2124,
-          "epss_peak": 0.40193,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-140097",
           "vendor": "vitejs",
           "product": "vite",
           "title": "Vite: Remote code execution using `__vite-browser-external` virtual module",
           "epss0": 0.01834,
-          "epss_peak": 0.01834,
+          "epss_peak": 0.59478,
           "kev": true
         }
       ]
@@ -9007,8 +8892,8 @@
       "total": 864,
       "backfilled": 1,
       "net_total": 863,
-      "kev": 1,
-      "kev_lag_median": 0,
+      "kev": 2,
+      "kev_lag_median": 20,
       "epss_p90": 0.01052,
       "epss_max": 0.09476,
       "coverage": 1.0,
@@ -9094,6 +8979,15 @@
           "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
           "epss0": 0.09476,
           "epss_peak": 0.98573,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-94182",
+          "vendor": "PaperCut",
+          "product": "PaperCut NG/MF",
+          "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
+          "epss0": 0.00479,
+          "epss_peak": 0.0076,
           "kev": true
         },
         {
@@ -9421,8 +9315,8 @@
       "total": 818,
       "backfilled": 2,
       "net_total": 816,
-      "kev": 0,
-      "kev_lag_median": null,
+      "kev": 3,
+      "kev_lag_median": 16,
       "epss_p90": 0.00607,
       "epss_max": 0.0427,
       "coverage": 1.0,
@@ -9500,7 +9394,35 @@
         "30": null,
         "90": null
       },
-      "named": []
+      "named": [
+        {
+          "id": "CVE-2026-107105",
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "title": "",
+          "epss0": 0.00541,
+          "epss_peak": 0.00702,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-107101",
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "title": "",
+          "epss0": 0.00577,
+          "epss_peak": 0.00699,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-13403",
+          "vendor": "Trellix",
+          "product": "Trellix HX Console",
+          "title": "",
+          "epss0": 0.00561,
+          "epss_peak": 0.00679,
+          "kev": true
+        }
+      ]
     },
     {
       "date": "2026-12-15",
@@ -9711,7 +9633,7 @@
       "total": 832,
       "backfilled": 26,
       "net_total": 806,
-      "kev": 6,
+      "kev": 7,
       "kev_lag_median": 1,
       "epss_p90": 0.00733,
       "epss_max": 0.02638,
@@ -10460,7 +10382,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.01081,
+          "max": 0.09362,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10471,16 +10417,7 @@
           "product": "Movable Type",
           "title": "",
           "epss0": 0.01089,
-          "epss_peak": 0.01089,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-144980",
-          "vendor": "Six Apart Ltd.",
-          "product": "Movable Type",
-          "title": "",
-          "epss0": 0.00759,
-          "epss_peak": 0.00759,
+          "epss_peak": 0.09362,
           "kev": true
         },
         {
@@ -10489,8 +10426,35 @@
           "product": "genericobject",
           "title": "GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file",
           "epss0": 0.00518,
-          "epss_peak": 0.00518,
+          "epss_peak": 0.02113,
           "kev": true
+        },
+        {
+          "id": "CVE-2026-144980",
+          "vendor": "Six Apart Ltd.",
+          "product": "Movable Type",
+          "title": "",
+          "epss0": 0.00759,
+          "epss_peak": 0.01298,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-158921",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "title": "",
+          "epss0": 0.02901,
+          "epss_peak": 0.0568,
+          "kev": false
+        },
+        {
+          "id": "CVE-2026-158924",
+          "vendor": "Mitel",
+          "product": "MiCollab",
+          "title": "",
+          "epss0": 0.02901,
+          "epss_peak": 0.0568,
+          "kev": false
         }
       ]
     },
@@ -10692,6 +10656,69 @@
           "kev": false
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "epss_model_version": "v2026.06.15",
+      "total": 337,
+      "backfilled": 2,
+      "net_total": 335,
+      "kev": 0,
+      "kev_lag_median": null,
+      "epss_p90": 0.00771,
+      "epss_max": 0.03525,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00771,
+          "max": 0.03525,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": []
     }
   ]
 }
