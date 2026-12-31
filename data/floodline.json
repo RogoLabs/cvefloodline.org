@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T18:49:14Z",
+  "generated": "2026-12-31T19:10:49Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -9,156 +9,21 @@
     90
   ],
   "mature_horizon": 30,
-  "kev_snapshot_date": "2026-12-30",
-  "latest_epss_date": "2026-12-30",
+  "kev_snapshot_date": "2026-12-31",
+  "latest_epss_date": "2026-12-31",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 54405,
-    "backfilled": 510,
-    "net_total": 53895,
-    "kev": 105,
+    "total": 54354,
+    "backfilled": 504,
+    "net_total": 53850,
+    "kev": 110,
     "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 61,
+    "cross10_matured": 62,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 35411
+    "matured_eligible_total": 35424
   },
   "days": [
-    {
-      "date": "2026-09-29",
-      "epss_model_version": "v2026.06.15",
-      "total": 608,
-      "backfilled": 6,
-      "net_total": 602,
-      "kev": 0,
-      "kev_lag_median": null,
-      "epss_p90": 0.00409,
-      "epss_max": 0.03044,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00409,
-          "max": 0.03044,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00451,
-          "max": 0.03044,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00469,
-          "max": 0.03044,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00482,
-          "max": 0.03044,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": []
-    },
     {
       "date": "2026-09-30",
       "epss_model_version": "v2026.06.15",
@@ -574,7 +439,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00443,
+          "max": 0.17488,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -2885,20 +2774,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109618",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via OOM corruption",
-          "epss0": 0.05307,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109619",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via stale global state",
           "epss0": 0.05757,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109618",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via OOM corruption",
+          "epss0": 0.05307,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7989,7 +7878,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00907,
+          "max": 0.8246,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 1,
+            "15": 1,
+            "20": 1,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 1,
+            "75": 1,
+            "80": 1,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -7999,7 +7912,7 @@
           "product": "Movable Type",
           "title": "",
           "epss0": 0.0213,
-          "epss_peak": 0.05295,
+          "epss_peak": 0.8246,
           "kev": true
         }
       ]
@@ -10515,7 +10428,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00839,
+          "max": 0.02942,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10719,6 +10656,115 @@
         "90": null
       },
       "named": []
+    },
+    {
+      "date": "2026-12-28",
+      "epss_model_version": "v2026.06.15",
+      "total": 557,
+      "backfilled": 0,
+      "net_total": 557,
+      "kev": 5,
+      "kev_lag_median": 2,
+      "epss_p90": 0.00834,
+      "epss_max": 0.04336,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00834,
+          "max": 0.04336,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": [
+        {
+          "id": "CVE-2026-161211",
+          "vendor": "validator",
+          "product": "validator",
+          "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
+          "epss0": 0.02955,
+          "epss_peak": 0.02955,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-160619",
+          "vendor": "PaperCut",
+          "product": "NG, MF",
+          "title": "",
+          "epss0": 0.01247,
+          "epss_peak": 0.01247,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-160777",
+          "vendor": "Halo Service Solutions",
+          "product": "HaloPSA",
+          "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets",
+          "epss0": 0.00997,
+          "epss_peak": 0.00997,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-160618",
+          "vendor": "PaperCut",
+          "product": "NG, MF",
+          "title": "Scan destination validation",
+          "epss0": 0.00613,
+          "epss_peak": 0.00613,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-160616",
+          "vendor": "PaperCut",
+          "product": "NG, MF",
+          "title": "Configuration can be changed by non-privileged users",
+          "epss0": 0.0054,
+          "epss_peak": 0.0054,
+          "kev": true
+        }
+      ]
     }
   ]
 }
