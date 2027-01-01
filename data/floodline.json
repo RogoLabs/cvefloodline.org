@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T19:10:49Z",
+  "generated": "2027-01-01T19:10:53Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,183 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-12-31",
-  "latest_epss_date": "2026-12-31",
+  "latest_epss_date": "2027-01-01",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 54354,
-    "backfilled": 504,
-    "net_total": 53850,
-    "kev": 110,
+    "total": 54504,
+    "backfilled": 501,
+    "net_total": 54003,
+    "kev": 107,
     "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 62,
+    "cross10_matured": 61,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 35424
+    "matured_eligible_total": 35550
   },
   "days": [
-    {
-      "date": "2026-09-30",
-      "epss_model_version": "v2026.06.15",
-      "total": 632,
-      "backfilled": 4,
-      "net_total": 628,
-      "kev": 3,
-      "kev_lag_median": 2,
-      "epss_p90": 0.00562,
-      "epss_max": 0.02654,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00562,
-          "max": 0.02654,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00444,
-          "max": 0.01819,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00554,
-          "max": 0.38928,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 3,
-            "15": 2,
-            "20": 2,
-            "25": 1,
-            "30": 1,
-            "35": 1,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00582,
-          "max": 0.63987,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 3,
-            "15": 2,
-            "20": 2,
-            "25": 2,
-            "30": 2,
-            "35": 2,
-            "40": 2,
-            "45": 2,
-            "50": 2,
-            "55": 2,
-            "60": 1,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-76504",
-          "vendor": "Cisco",
-          "product": "Cisco Catalyst SD-WAN Manager",
-          "title": "Cisco Catalyst SD-WAN Manager System Account Authorization Bypass Vulnerability",
-          "epss0": 0.01096,
-          "epss_peak": 0.63987,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-102489",
-          "vendor": "Zammad GmbH",
-          "product": "Zammad",
-          "title": "Undisclosed RCE in Zammad v6.3 and higher",
-          "epss0": 0.00709,
-          "epss_peak": 0.55697,
-          "kev": true
-        },
-        {
-          "id": "CVE-2026-102490",
-          "vendor": "Zammad GmbH",
-          "product": "Zammad",
-          "title": "Undisclosed LPE in Zammad v1.5.0 to v7.1.0-alpha",
-          "epss0": 0.00319,
-          "epss_peak": 0.12304,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-10-01",
       "epss_model_version": "v2026.06.15",
@@ -584,7 +421,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00433,
+          "max": 0.00899,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": []
     },
@@ -2774,20 +2635,20 @@
       },
       "named": [
         {
-          "id": "CVE-2026-109619",
-          "vendor": "PHP Group",
-          "product": "PHP",
-          "title": "RCE via stale global state",
-          "epss0": 0.05757,
-          "epss_peak": 0.99999,
-          "kev": true
-        },
-        {
           "id": "CVE-2026-109618",
           "vendor": "PHP Group",
           "product": "PHP",
           "title": "RCE via OOM corruption",
           "epss0": 0.05307,
+          "epss_peak": 0.99999,
+          "kev": true
+        },
+        {
+          "id": "CVE-2026-109619",
+          "vendor": "PHP Group",
+          "product": "PHP",
+          "title": "RCE via stale global state",
+          "epss0": 0.05757,
           "epss_peak": 0.99999,
           "kev": true
         },
@@ -7999,7 +7860,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.00974,
+          "max": 0.69528,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 2,
+            "15": 2,
+            "20": 2,
+            "25": 1,
+            "30": 1,
+            "35": 1,
+            "40": 1,
+            "45": 1,
+            "50": 1,
+            "55": 1,
+            "60": 1,
+            "65": 1,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -8009,7 +7894,7 @@
           "product": "TeamCity",
           "title": "",
           "epss0": 0.0154,
-          "epss_peak": 0.01662,
+          "epss_peak": 0.69528,
           "kev": true
         },
         {
@@ -8027,7 +7912,7 @@
           "product": "ADManager Plus",
           "title": "Authenticated Command Injection",
           "epss0": 0.23529,
-          "epss_peak": 0.23529,
+          "epss_peak": 0.24045,
           "kev": false
         }
       ]
@@ -10515,7 +10400,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.007,
+          "max": 0.04833,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10765,6 +10674,69 @@
           "kev": true
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "epss_model_version": "v2026.06.15",
+      "total": 782,
+      "backfilled": 1,
+      "net_total": 781,
+      "kev": 0,
+      "kev_lag_median": null,
+      "epss_p90": 0.00844,
+      "epss_max": 0.03084,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00844,
+          "max": 0.03084,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": []
     }
   ]
 }
