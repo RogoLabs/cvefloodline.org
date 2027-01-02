@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T19:10:53Z",
+  "generated": "2027-01-02T17:38:08Z",
   "window_days": 90,
   "days_present": 90,
   "horizons": [
@@ -10,165 +10,20 @@
   ],
   "mature_horizon": 30,
   "kev_snapshot_date": "2026-12-31",
-  "latest_epss_date": "2027-01-01",
+  "latest_epss_date": "2027-01-02",
   "latest_epss_model_version": "v2026.06.15",
   "summary": {
-    "total": 54504,
-    "backfilled": 501,
-    "net_total": 54003,
-    "kev": 107,
+    "total": 54606,
+    "backfilled": 497,
+    "net_total": 54109,
+    "kev": 106,
     "cross10_pit": 18,
     "mature_horizon": 30,
-    "cross10_matured": 61,
+    "cross10_matured": 62,
     "matured_eligible_days": 63,
-    "matured_eligible_total": 35550
+    "matured_eligible_total": 36429
   },
   "days": [
-    {
-      "date": "2026-10-01",
-      "epss_model_version": "v2026.06.15",
-      "total": 394,
-      "backfilled": 5,
-      "net_total": 389,
-      "kev": 1,
-      "kev_lag_median": 0,
-      "epss_p90": 0.00448,
-      "epss_max": 0.01933,
-      "coverage": 1.0,
-      "thresholds": {
-        "10": 0,
-        "15": 0,
-        "20": 0,
-        "25": 0,
-        "30": 0,
-        "35": 0,
-        "40": 0,
-        "45": 0,
-        "50": 0,
-        "55": 0,
-        "60": 0,
-        "65": 0,
-        "70": 0,
-        "75": 0,
-        "80": 0,
-        "85": 0,
-        "90": 0,
-        "95": 0
-      },
-      "maturation": {
-        "0": {
-          "p90": 0.00448,
-          "max": 0.01933,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "7": {
-          "p90": 0.00521,
-          "max": 0.02201,
-          "coverage": 1.0,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "30": {
-          "p90": 0.00523,
-          "max": 0.04573,
-          "coverage": 0.9975,
-          "thresholds": {
-            "10": 0,
-            "15": 0,
-            "20": 0,
-            "25": 0,
-            "30": 0,
-            "35": 0,
-            "40": 0,
-            "45": 0,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        },
-        "90": {
-          "p90": 0.00561,
-          "max": 0.48443,
-          "coverage": 0.9949,
-          "thresholds": {
-            "10": 1,
-            "15": 1,
-            "20": 1,
-            "25": 1,
-            "30": 1,
-            "35": 1,
-            "40": 1,
-            "45": 1,
-            "50": 0,
-            "55": 0,
-            "60": 0,
-            "65": 0,
-            "70": 0,
-            "75": 0,
-            "80": 0,
-            "85": 0,
-            "90": 0,
-            "95": 0
-          }
-        }
-      },
-      "named": [
-        {
-          "id": "CVE-2026-104286",
-          "vendor": "Fortinet",
-          "product": "FortiMail",
-          "title": "",
-          "epss0": 0.01779,
-          "epss_peak": 0.48443,
-          "kev": true
-        }
-      ]
-    },
     {
       "date": "2026-10-02",
       "epss_model_version": "v2026.06.15",
@@ -556,7 +411,31 @@
             "95": 0
           }
         },
-        "90": null
+        "90": {
+          "p90": 0.00418,
+          "max": 0.88124,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 3,
+            "15": 2,
+            "20": 2,
+            "25": 2,
+            "30": 2,
+            "35": 2,
+            "40": 2,
+            "45": 2,
+            "50": 2,
+            "55": 2,
+            "60": 2,
+            "65": 2,
+            "70": 2,
+            "75": 2,
+            "80": 2,
+            "85": 1,
+            "90": 0,
+            "95": 0
+          }
+        }
       },
       "named": [
         {
@@ -565,7 +444,7 @@
           "product": "AhsayCBS",
           "title": "Ahsay AhsayCBS Replication Receiver UpdateReceivers.do os command injection",
           "epss0": 0.01843,
-          "epss_peak": 0.81763,
+          "epss_peak": 0.88124,
           "kev": true
         },
         {
@@ -574,7 +453,7 @@
           "product": "AhsayCBS",
           "title": "Ahsay AhsayCBS API ApiStructsAction.java checkSysPwd improper authentication",
           "epss0": 0.00383,
-          "epss_peak": 0.7947,
+          "epss_peak": 0.84478,
           "kev": true
         },
         {
@@ -583,7 +462,7 @@
           "product": "ADC",
           "title": "Memory overflow vulnerability  leading to Denial of Service",
           "epss0": 0.00276,
-          "epss_peak": 0.11388,
+          "epss_peak": 0.11406,
           "kev": true
         }
       ]
@@ -7999,7 +7878,31 @@
             "95": 0
           }
         },
-        "30": null,
+        "30": {
+          "p90": 0.009,
+          "max": 0.11676,
+          "coverage": 0.9984,
+          "thresholds": {
+            "10": 1,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "90": null
       },
       "named": [
@@ -8009,7 +7912,7 @@
           "product": "Azure API Management (APIM)",
           "title": "Azure API Management Elevation of Privilege Vulnerability",
           "epss0": 0.01499,
-          "epss_peak": 0.09728,
+          "epss_peak": 0.11676,
           "kev": true
         },
         {
@@ -8018,7 +7921,7 @@
           "product": "Acronis Backup plugin for cPanel & WHM",
           "title": "",
           "epss0": 0.01841,
-          "epss_peak": 0.04833,
+          "epss_peak": 0.04853,
           "kev": true
         }
       ]
@@ -10237,7 +10140,7 @@
           "kev": true
         },
         {
-          "id": "CVE-2026-158921",
+          "id": "CVE-2026-158924",
           "vendor": "Mitel",
           "product": "MiCollab",
           "title": "",
@@ -10246,7 +10149,7 @@
           "kev": false
         },
         {
-          "id": "CVE-2026-158924",
+          "id": "CVE-2026-158921",
           "vendor": "Mitel",
           "product": "MiCollab",
           "title": "",
@@ -10487,7 +10390,31 @@
             "95": 0
           }
         },
-        "7": null,
+        "7": {
+          "p90": 0.00783,
+          "max": 0.05458,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
         "30": null,
         "90": null
       },
@@ -10710,6 +10637,69 @@
         "0": {
           "p90": 0.00844,
           "max": 0.03084,
+          "coverage": 1.0,
+          "thresholds": {
+            "10": 0,
+            "15": 0,
+            "20": 0,
+            "25": 0,
+            "30": 0,
+            "35": 0,
+            "40": 0,
+            "45": 0,
+            "50": 0,
+            "55": 0,
+            "60": 0,
+            "65": 0,
+            "70": 0,
+            "75": 0,
+            "80": 0,
+            "85": 0,
+            "90": 0,
+            "95": 0
+          }
+        },
+        "7": null,
+        "30": null,
+        "90": null
+      },
+      "named": []
+    },
+    {
+      "date": "2026-12-30",
+      "epss_model_version": "v2026.06.15",
+      "total": 496,
+      "backfilled": 1,
+      "net_total": 495,
+      "kev": 0,
+      "kev_lag_median": null,
+      "epss_p90": 0.00847,
+      "epss_max": 0.03198,
+      "coverage": 1.0,
+      "thresholds": {
+        "10": 0,
+        "15": 0,
+        "20": 0,
+        "25": 0,
+        "30": 0,
+        "35": 0,
+        "40": 0,
+        "45": 0,
+        "50": 0,
+        "55": 0,
+        "60": 0,
+        "65": 0,
+        "70": 0,
+        "75": 0,
+        "80": 0,
+        "85": 0,
+        "90": 0,
+        "95": 0
+      },
+      "maturation": {
+        "0": {
+          "p90": 0.00847,
+          "max": 0.03198,
           "coverage": 1.0,
           "thresholds": {
             "10": 0,
